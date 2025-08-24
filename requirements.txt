@@ -1,6 +1,6 @@
-streamlit
-boto3
-python-dotenv
-qrcode
-pyperclip
-Pillow
+streamlit==1.48.1
+boto3==1.40.16
+python-dotenv==1.1.1
+qrcode==8.2
+pyperclip==1.9.0
+Pillow==11.3.0
